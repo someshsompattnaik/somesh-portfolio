@@ -1,0 +1,300 @@
+{
+  "profile": {
+    "name": "Somesh Som Pattnaik",
+    "firstName": "Somesh",
+    "role": "Cybersecurity Analyst",
+    "subRole": "SOC Operations & Threat Hunting",
+    "age": 25,
+    "hometown": "Angul, Odisha",
+    "location": "Ahmedabad, Gujarat, India",
+    "phone": "+91-7978763263",
+    "email": "someshsom13@gmail.com",
+    "linkedinUrl": "https://www.linkedin.com/in/somesh-som-pattnaik",
+    "formspreeEndpoint": "",
+    "portraitUrl": "/images/somesh.jpg",
+    "aboutImageUrl": "/images/about-soc-desk.jpg",
+    "heroHeadline": "Turning raw security telemetry into decisive defense.",
+    "heroBio": "I’m Somesh Som Pattnaik, a 25-year-old Cybersecurity Analyst originally from Angul, Odisha, and currently based in Ahmedabad, Gujarat. I specialize in defensive security, SOC operations, and proactive threat hunting—turning raw telemetry into actionable defense. Outside of triaging alerts and writing custom SIEM detection rules, I enjoy competing in CTFs, building home security labs, and capturing moments through photography.",
+    "aboutHeading": "Built for defensive clarity under real-world alert pressure.",
+    "aboutParagraphs": [
+      "Originally from Angul, Odisha, and currently working out of Ahmedabad, Gujarat, I’m a 25-year-old Cybersecurity Analyst dedicated to defending modern cloud and enterprise environments. Holding a B.Tech in Computer Science, I focus on real-time alert triage, incident response, and vulnerability management across SIEM, SOAR, and EDR platforms like Wazuh, Splunk, CrowdStrike, and AWS.",
+      "My day-to-day revolves around protecting infrastructure through SOC monitoring, threat hunting, and root cause analysis. When I’m not analyzing logs or simulating attack paths in my home lab, you’ll likely find me tackling CTF challenges, writing about security architecture, or out exploring with a camera."
+    ],
+    "resumeSummary": "Cybersecurity Analyst and Security Operations Center (SOC) Analyst specializing in 24/7 security monitoring, threat hunting, Incident Response (IR), and SIEM detection engineering across enterprise and multi-cloud environments (AWS, Microsoft 365, Google Workspace). Proven track record triaging alerts, building correlation rules in Wazuh, Splunk, and Invinsense, and containing threats with CrowdStrike Falcon, Microsoft Defender, Morphisec, and Bitdefender."
+  },
+  "metrics": [
+    { "value": "99%+", "label": "SLA Compliance" },
+    { "value": "-25%", "label": "MTTR Reduction" },
+    { "value": "-30%", "label": "Alert Noise Cut" },
+    { "value": "24/7", "label": "Cloud & SOC Ops" }
+  ],
+  "capabilities": [
+    {
+      "id": "soc-monitoring",
+      "title": "24/7 SOC Monitoring & Triage",
+      "metric": "99%+ SLA",
+      "description": "Real-time L1/L2 alert triage across enterprise networks, endpoints, AWS, M365, and Google Workspace.",
+      "tools": ["Wazuh", "Splunk", "Invinsense", "Log360"]
+    },
+    {
+      "id": "incident-response",
+      "title": "Threat Hunting & Incident Response",
+      "metric": "-25% MTTR",
+      "description": "MITRE ATT&CK-mapped hunting, host isolation, and threat remediation across endpoint telemetry.",
+      "tools": ["CrowdStrike Falcon", "Defender", "Morphisec", "Bitdefender"]
+    },
+    {
+      "id": "siem-soar",
+      "title": "SIEM Engineering & SOAR Playbooks",
+      "metric": "-30% Noise",
+      "description": "Custom decoders, correlation rules for APTs/lateral movement, and Shuffle SOAR + TheHive automation.",
+      "tools": ["Custom Decoders", "Shuffle SOAR", "TheHive", "Freshdesk"]
+    },
+    {
+      "id": "cloud-vuln",
+      "title": "Cloud, Email & Vulnerability Defense",
+      "metric": "Multi-Cloud",
+      "description": "Phishing, ransomware, and WAF investigations enriched via CloudSEK, plus TVM CVE prioritization.",
+      "tools": ["Cloudflare WAF", "Check Point", "CloudSEK", "TVM"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "intrusense",
+      "title": "Intrusense — Open-Source SIEM Platform",
+      "subtitle": "Real-Time Log Ingestion, Correlation & Threat Surveillance",
+      "category": "Academic Capstone",
+      "period": "Jan 2025 – Apr 2025",
+      "featured": true,
+      "image": "/images/project-intrusense.jpg",
+      "summary": "Architected and built a lightweight SIEM platform using Python (Flask) and Elasticsearch for high-speed log indexing, normalization, real-time correlation, and SOC alert management.",
+      "problem": "Designed to deliver fast, transparent multi-source log normalization and severity-based intrusion detection without heavy enterprise overhead.",
+      "highlights": [
+        "Built with Python (Flask) and Elasticsearch for high-speed log indexing, querying, and storage.",
+        "Engineered automated SIEM pipelines for multi-source log ingestion, event normalization, correlation rules, and severity-based alerting to catch brute-force and network intrusion patterns.",
+        "Developed a responsive SOC web dashboard with HTML5, CSS3, and JavaScript for real-time event monitoring and alert lifecycle tracking."
+      ],
+      "stack": ["Python (Flask)", "Elasticsearch", "HTML5", "CSS3", "JavaScript", "Linux"],
+      "repoUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "siem-correlation",
+      "title": "SIEM Detection & Correlation Engineering",
+      "subtitle": "Custom Decoders & MITRE ATT&CK Use Cases",
+      "category": "Detection Engineering",
+      "period": "Dec 2025 – Present",
+      "featured": false,
+      "image": "/images/project-detection-lab.jpg",
+      "summary": "Engineered and tuned custom SIEM correlation rules and decoders across Wazuh, Splunk, and Invinsense to uncover lateral movement, privilege escalation, and APT activity.",
+      "problem": "High alert volume from default vendor rules was masking true-positive lateral movement and privilege escalation signals.",
+      "highlights": [
+        "Built custom decoders and MITRE ATT&CK-mapped correlation rules across Wazuh, Splunk, Invinsense, and ManageEngine Log360.",
+        "Reduced false-positive alert noise by 30% through systematic baseline tuning and threshold refinement."
+      ],
+      "stack": ["Wazuh", "Splunk", "Invinsense", "ELK Stack", "MITRE ATT&CK"],
+      "repoUrl": "",
+      "liveUrl": ""
+    },
+    {
+      "id": "soar-automation",
+      "title": "SOAR Triage & Multi-Cloud Containment",
+      "subtitle": "Shuffle SOAR, TheHive & CloudSEK Enrichment",
+      "category": "SOAR & Incident Response",
+      "period": "Dec 2025 – Present",
+      "featured": false,
+      "image": "/images/project-soar-playbook.jpg",
+      "summary": "Automated repetitive triage workflows in Shuffle SOAR and orchestrated case lifecycles in TheHive and Freshdesk to accelerate containment across endpoints and cloud platforms.",
+      "problem": "Manual IoC lookups and repetitive L1 triage steps slowed down incident containment across distributed cloud and endpoint tools.",
+      "highlights": [
+        "Automated IoC enrichment with CloudSEK threat intelligence and streamlined case management in TheHive and Freshdesk.",
+        "Cut Mean Time to Respond (MTTR) by 25% alongside rapid host isolation via CrowdStrike Falcon and Microsoft Defender."
+      ],
+      "stack": ["Shuffle SOAR", "TheHive", "CloudSEK", "CrowdStrike Falcon", "AWS Security"],
+      "repoUrl": "",
+      "liveUrl": ""
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "siem",
+      "title": "SIEM & Log Management",
+      "shortTitle": "SIEM & Logs",
+      "description": "Log ingestion, custom decoder authoring, correlation rules, and threat hunting.",
+      "skills": [
+        "Wazuh",
+        "Splunk",
+        "Invinsense",
+        "ManageEngine Log360",
+        "Elasticsearch",
+        "ELK Stack",
+        "Log Analysis",
+        "Event Correlation",
+        "Decoders"
+      ]
+    },
+    {
+      "id": "edr",
+      "title": "EDR & Endpoint Security",
+      "shortTitle": "EDR & Endpoints",
+      "description": "Real-time endpoint telemetry, threat containment, and host isolation.",
+      "skills": [
+        "CrowdStrike Falcon",
+        "Microsoft Defender for Endpoint",
+        "Morphisec",
+        "Bitdefender GravityZone",
+        "Endpoint Detection and Response (EDR)",
+        "Host Isolation"
+      ]
+    },
+    {
+      "id": "soar",
+      "title": "SOAR & Incident Management",
+      "shortTitle": "SOAR & IR Ops",
+      "description": "Automated triage playbooks, case lifecycle tracking, and SLA governance.",
+      "skills": [
+        "Shuffle SOAR",
+        "TheHive",
+        "Freshdesk",
+        "Automated Playbooks",
+        "L1 and L2 Alert Triage",
+        "Incident Escalation",
+        "SLA Compliance"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud, Network & Email Security",
+      "shortTitle": "Cloud & Network",
+      "description": "Multi-cloud security monitoring, web application firewalls, and email defense.",
+      "skills": [
+        "AWS Security",
+        "Microsoft 365 (M365)",
+        "Google Workspace (GWS)",
+        "Cloudflare WAF",
+        "Check Point Email Security"
+      ]
+    },
+    {
+      "id": "intel",
+      "title": "Threat Intelligence & Frameworks",
+      "shortTitle": "Threat Intel",
+      "description": "Adversary TTP mapping, IoC enrichment, and proactive threat research.",
+      "skills": [
+        "CloudSEK",
+        "MITRE ATT&CK Framework",
+        "Cyber Kill Chain",
+        "OSINT",
+        "Indicators of Compromise (IoCs) Enrichment"
+      ]
+    },
+    {
+      "id": "secops",
+      "title": "Security Operations",
+      "shortTitle": "SecOps Core",
+      "description": "End-to-end investigation, vulnerability management, and root cause analysis.",
+      "skills": [
+        "24/7 SOC Monitoring",
+        "Threat Hunting",
+        "Incident Response (IR)",
+        "Phishing, Malware & Ransomware Analysis",
+        "TVM",
+        "Vulnerability Assessment",
+        "False Positive Tuning",
+        "Root Cause Analysis (RCA)"
+      ]
+    },
+    {
+      "id": "scripting",
+      "title": "OS & Scripting",
+      "shortTitle": "OS & Code",
+      "description": "Systems administration and custom security tooling development.",
+      "skills": [
+        "Linux (Ubuntu, Kali Linux)",
+        "Windows Server",
+        "Windows Desktop",
+        "Python (Flask)",
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "infopercept-analyst",
+      "role": "Cybersecurity Analyst (SOC Analyst)",
+      "company": "Infopercept Consulting Pvt. Ltd.",
+      "location": "Ahmedabad, India",
+      "period": "Dec 2025 – Present",
+      "type": "Full-Time",
+      "highlights": [
+        "Monitor and triage real-time security alerts across networks, endpoints, and cloud platforms (AWS, Microsoft 365, Google Workspace) using Wazuh, Invinsense, Splunk, and ManageEngine Log360, maintaining 99%+ Service Level Agreement (SLA) compliance.",
+        "Execute threat hunting and end-to-end Incident Response (IR) mapped to MITRE ATT&CK Tactics, Techniques, and Procedures (TTPs); isolate hosts and remediate threats via CrowdStrike Falcon, Microsoft Defender, Morphisec, and Bitdefender, cutting MTTR by 25%.",
+        "Engineer, tune, and maintain custom SIEM correlation rules, decoders, and detection use cases to uncover Advanced Persistent Threats (APTs), lateral movement, and privilege escalation while reducing false-positive alert noise by 30%.",
+        "Investigate phishing campaigns, ransomware and malware alerts, and web application attacks across Check Point Email Security and Cloudflare WAF, enriching Indicators of Compromise (IoCs) with CloudSEK threat intelligence to establish root cause and blast radius.",
+        "Automate repetitive triage playbooks in Shuffle SOAR, manage incident lifecycles in TheHive and Freshdesk, author Root Cause Analysis (RCA) reports, and collaborate with IT and infrastructure teams to harden defenses."
+      ],
+      "tags": [
+        "Wazuh",
+        "Splunk",
+        "CrowdStrike Falcon",
+        "Shuffle SOAR",
+        "TheHive",
+        "MITRE ATT&CK",
+        "CloudSEK",
+        "Cloudflare WAF"
+      ]
+    },
+    {
+      "id": "infopercept-intern",
+      "role": "SOC Analyst Intern",
+      "company": "Infopercept Consulting Pvt. Ltd.",
+      "location": "Ahmedabad, India",
+      "period": "Jul 2024 – Aug 2024",
+      "type": "Internship",
+      "highlights": [
+        "Configured and monitored Security Information and Event Management (SIEM) dashboards, analyzing system, firewall, and application logs to detect anomalous behavior and policy violations.",
+        "Conducted vulnerability assessments across enterprise servers and network devices using Threat and Vulnerability Management (TVM) tools, prioritizing critical Common Vulnerabilities and Exposures (CVEs) and tracking remediation.",
+        "Performed Level-1 (L1) alert triage, validated security incidents against Standard Operating Procedures (SOPs), documented findings, and escalated high-priority threats to senior SOC analysts."
+      ],
+      "tags": ["SIEM Dashboards", "TVM", "CVE Prioritization", "L1 Alert Triage", "SOP Validation"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Synergy Institute of Engineering and Technology, Odisha",
+      "period": "Dec 2021 – May 2025"
+    },
+    {
+      "degree": "Senior Secondary Education (CBSE)",
+      "institution": "Vikash The Concept School, Odisha",
+      "period": "Mar 2018 – Mar 2020"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Google Cybersecurity Professional Certificate",
+      "issuer": "Google (Coursera)",
+      "badge": "Core Defense"
+    },
+    {
+      "title": "OPSWAT Endpoint Compliance Associate (OECA)",
+      "issuer": "OPSWAT Academy",
+      "badge": "Endpoint Security"
+    },
+    {
+      "title": "OPSWAT Network Security Associate (ONSA)",
+      "issuer": "OPSWAT Academy",
+      "badge": "Network Security"
+    }
+  ],
+  "leadership": [
+    {
+      "role": "Organizing Coordinator",
+      "organization": "Cyber Dojo: The School of Cyber Defense",
+      "description": "Coordinated cybersecurity workshops, hands-on defense training sessions, and student cyber-awareness initiatives."
+    }
+  ]
+}
